@@ -5,44 +5,39 @@ This document is auto-generated. Do not edit manually.
 | Addon | Description | Source | Profiles |
 |---|---|---|---|
 | !ArchonLogger |  | https://www.curseforge.com/wow/addons/search?search=%21ArchonLogger | none |
-| Ace3 | AddOn development framework | http://www.wowace.com | none |
-| Archon Tooltip |  | https://www.curseforge.com/wow/addons/search?search=Archon+Tooltip | none |
-| Archon Tooltip DB - US and Oceanic |  | https://www.curseforge.com/wow/addons/search?search=Archon+Tooltip+DB+-+US+and+Oceanic | none |
+| Achievements | Blizzard Achievement UI compatibility layer for Classic Era, The Burning Crusade and World of Warcraft: Forever. | https://github.com/Deathwing/Achievements | none |
 | Auctionator | A lightweight addon that makes it easy and fast to buy, sell and manage auctions | https://www.curseforge.com/wow/addons/auctionator | none |
+| AutoStartAttack | Starts auto-attack when you press an action bar key on a hostile target | https://www.curseforge.com/wow/addons/search?search=AutoStartAttack | none |
 | Baganator |  | https://www.curseforge.com/wow/addons/search?search=Baganator | [Profiles/Baganator/Baganator.txt](Profiles/Baganator/Baganator.txt); [download zip](Downloads/Profiles/baganator.zip) |
+| Baganator AH | Adds buttons to the Baganator bank and bag windows that search every item on the Auction House through a temporary Auctionator list. | https://www.curseforge.com/wow/addons/search?search=Baganator+AH | none |
+| Baganator+ | Mark individual bag items to prevent accidental transfers and sales.|nmade by: w2lf | https://www.curseforge.com/wow/addons/search?search=Baganator%2B | [Profiles/Baganator/Baganator.txt](Profiles/Baganator/Baganator.txt); [download zip](Downloads/Profiles/baganator.zip) |
 | Better Fishing | Single Keybind/Double Click Fishing and Enhanced Sound while fishing|n|nSlash command: /bf, /betterfishing | https://www.curseforge.com/wow/addons/search?search=Better+Fishing | none |
 | BigWigs | Modular, lightweight, non-intrusive approach to boss encounter warnings. | https://github.com/BigWigsMods | none |
 | BugGrabber | Grabs bugs for the bug sack. | https://www.curseforge.com/wow/addons/search?search=BugGrabber | none |
 | BugSack | Toss those bugs inna sack. | https://github.com/funkydude/BugSack | none |
 | Class Codex | Stat priorities, talent builds, rotation guides, and gearing recommendations for your current spec. | https://www.icy-veins.com/download | none |
-| CraftSim | Calculates the average profit based on your profession stats and other tools for the war within gold making | https://www.curseforge.com/wow/addons/search?search=CraftSim | none |
-| Decor Treasure Hunt | Neighborhood Decor Treasure Hunt Quests | https://www.curseforge.com/wow/addons/search?search=Decor+Treasure+Hunt | none |
-| Delve Companion | One-stop addon to make Delves experience even better! | https://github.com/FunDeliveryGames/wow-delve-companion | none |
-| Delves helper | Useful functionality for Delves | https://www.curseforge.com/wow/addons/search?search=Delves+helper | none |
 | Dialogue UI | Quest Dialogue UI | https://www.curseforge.com/wow/addons/search?search=Dialogue+UI | none |
-| EllesmereUI | Shared framework for the EllesmereUI addon suite | https://www.curseforge.com/wow/addons/search?search=EllesmereUI | [Profiles/EllesmereUI/EUI - Desktop - Healer.txt](Profiles/EllesmereUI/EUI%20-%20Desktop%20-%20Healer.txt); [Profiles/EllesmereUI/EUI - Desktop.txt](Profiles/EllesmereUI/EUI%20-%20Desktop.txt); [Profiles/EllesmereUI/EUI - Laptop.txt](Profiles/EllesmereUI/EUI%20-%20Laptop.txt); [download zip](Downloads/Profiles/ellesmereui.zip) |
-| Enhanced Crafting | Crafting assistant with crafter search and order guidance | https://www.curseforge.com/wow/addons/search?search=Enhanced+Crafting | none |
-| Fishing Derby | Tips for catching fish in Hallowfall Fishing Derby | https://www.curseforge.com/wow/addons/search?search=Fishing+Derby | none |
+| DungeonJournal | Boss, loot and quest journal for WoW Classic dungeons. | https://www.curseforge.com/wow/addons/search?search=DungeonJournal | none |
+| EllesmereUI | Shared framework for the EllesmereUI addon suite | https://www.curseforge.com/wow/addons/search?search=EllesmereUI | [Profiles/EllesmereUI/EUI - Desktop - Healer.txt](Profiles/EllesmereUI/EUI%20-%20Desktop%20-%20Healer.txt); [Profiles/EllesmereUI/EUI - Desktop.txt](Profiles/EllesmereUI/EUI%20-%20Desktop.txt); [Profiles/EllesmereUI/EUI - Forever - Desktop.txt](Profiles/EllesmereUI/EUI%20-%20Forever%20-%20Desktop.txt); [Profiles/EllesmereUI/EUI - Laptop.txt](Profiles/EllesmereUI/EUI%20-%20Laptop.txt); [download zip](Downloads/Profiles/ellesmereui.zip) |
+| Forever Dungeon Routes | Dungeon map for all dungeons and raids of WoW: Forever: routes, boss order and notes for the classic dungeons, own maps for the new ones, boss positions in the raids. Bosses tick themselves off. Create, edit and share your own routes, or take one over from the route list. Click a raid boss and watch its fight: animated guides and replays. | https://www.curseforge.com/wow/addons/search?search=Forever+Dungeon+Routes | none |
+| Forever Loot Sparkles | Always shows the sparkle effect on lootable quest items. Switches the loot sparkle back on at login and whenever a graphics change resets it. Options under Options > AddOns. | https://www.curseforge.com/wow/addons/search?search=Forever+Loot+Sparkles | none |
+| Glassy | Immersive and minimalistic chat UI. | https://www.curseforge.com/wow/addons/search?search=Glassy | none |
 | GTFO | GTFO, you're dying! | https://www.curseforge.com/wow/addons/search?search=GTFO | none |
 | GuildOS Guild Manager | Guild manager for WoW: Forever and Retail: roster, raid attendance, cores, recruitment and professions | https://github.com/danielcosta42/GuildOS | none |
 | Guilds of WoW | Guilds of WoW guild herald for Classic Era servers | https://guildsofwow.com | none |
-| HandyNotes | Handy notes for your maps | https://www.curseforge.com/wow/addons/search?search=HandyNotes | none |
-| Item Upgrade Quality Icons | Adds the Profession Quality icon to upgradeable items, such as Explorer, Adventurer, Veteran, Champion, and Hero. | https://www.curseforge.com/wow/addons/search?search=Item+Upgrade+Quality+Icons | none |
+| Hekili Forever | Hekili Forever: a priority helper for WoW Forever, based on the original work by Hekili. A fork made with the original author's permission; not the original project. | https://github.com/zmsl/hekili | none |
 | LittleWigs | Boss warnings for 5-man dungeons & scenarios. | https://www.curseforge.com/wow/addons/search?search=LittleWigs | none |
-| Myu's Knowledge Points Tracker | Tracks acquisition of knowledge points for professions | https://www.curseforge.com/wow/addons/search?search=Myu%27s+Knowledge+Points+Tracker | none |
-| No Mats; No Make | NPC Orders - shows the reward icons without needing to mouse over | https://www.curseforge.com/wow/addons/search?search=No+Mats%3B+No+Make | none |
+| Macro Toolkit | Enhanced macro frame with additional tools | https://www.curseforge.com/wow/addons/search?search=Macro+Toolkit | none |
+| MacroToolkit Icon Data | Load on demand data for MacroToolkit | https://www.curseforge.com/wow/addons/search?search=MacroToolkit+Icon+Data | none |
 | Pawn | Pawn helps you compare items and find upgrades. | https://www.curseforge.com/wow/addons/search?search=Pawn | none |
+| Polestar | Leveling guides for World of Warcraft: Forever. | https://github.com/Polestar-Guides/polestar | none |
 | Postbox | A modern mailbox replacement: clear a full inbox in one click or just the mail you choose, complete any recipient as you type, right-click to attach, and see what is waiting without visiting a mailbox. Wears your ElvUI or EllesmereUI look. | https://github.com/egsherlock/Postbox | none |
-| Raider.IO Mythic Plus, Raiding, and Recruitment | Shows Raider.IO Mythic+ Score, Raid Progress, and Recruitment status in-game. Make sure to load one or more region DB. | https://raider.io | none |
-| RareSight | EllesmereUI integration for RareScanner or SilverDragon, with a shared alert-source selector. | https://www.curseforge.com/wow/addons/search?search=RareSight | none |
-| SilverDragon | Remember where rares were | https://www.curseforge.com/wow/addons/search?search=SilverDragon | none |
+| SharedMedia | Inserts some media into LibSharedMedia's storage. | https://www.curseforge.com/wow/addons/search?search=SharedMedia | none |
 | Simple Addon Manager | A simple to use Addon Manager with profile, search, category filter, and more. | https://www.curseforge.com/wow/addons/search?search=Simple+Addon+Manager | none |
-| Simulationcraft | Constructs SimC export strings | https://www.curseforge.com/wow/addons/search?search=Simulationcraft | none |
-| Slow Faller | Temporarily rebinds the jump key to a slow fall spell when falling. | https://www.curseforge.com/wow/addons/search?search=Slow+Faller | none |
 | Syndicator |  | https://www.curseforge.com/wow/addons/search?search=Syndicator | none |
-| Talent Tree Tweaks | Various improvements and addition to the Dragonflight talent tree UI | https://www.curseforge.com/wow/addons/search?search=Talent+Tree+Tweaks | none |
 | TipTac | Highly Customizable Tooltip Enhancement Addon | https://www.curseforge.com/wow/addons/tiptac-reborn | none |
 | TipTacItemRef | Improved ItemRefTooltip | https://www.curseforge.com/wow/addons/tiptac-reborn | none |
 | TipTacOptions | Option Dialog for TipTac | https://www.curseforge.com/wow/addons/tiptac-reborn | none |
 | TipTacTalents | Adds Talent Spec and Average Item Level to Player Tooltips | https://www.curseforge.com/wow/addons/tiptac-reborn | none |
-| Waypoint UI | An in-world waypoint and pinpoint to show relevant information directly in world-space. | https://www.curseforge.com/wow/addons/search?search=Waypoint+UI | none |
+| Trailnotes Pages 0.1.4 | Track Classic page collections across your bags, bank, mail and known same-realm/client/ruleset alts. Standalone. | https://www.curseforge.com/wow/addons/search?search=Trailnotes+Pages+0.1.4 | none |
+| Warchive | Your character's life, recorded. A permanent journal of every level, zone, fight and coin. | https://www.curseforge.com/wow/addons/search?search=Warchive | none |
